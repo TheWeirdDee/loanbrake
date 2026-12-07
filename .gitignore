@@ -1,0 +1,26 @@
+# Planning files and private notes stay out of this public repo
+*PRD*.md
+notes/
+.planning/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Media
+*.mp4
+*.mov
+*.webm
+
+# Build and tooling output
+coverage/
+node_modules/
+.next/
+.next-build/
+dist/
+out/
+cache/
+broadcast/**/dry-run/
+*.tsbuildinfo
+next-env.d.ts

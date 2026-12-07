@@ -1,0 +1,11 @@
+{
+  "name": "loanbrake",
+  "private": true,
+  "packageManager": "pnpm@11.5.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "pnpm --filter @loanbrake/web dev",
+    "build": "pnpm --filter @loanbrake/web build",
+    "typecheck": "pnpm --filter @loanbrake/web typecheck"
+  }
+}
