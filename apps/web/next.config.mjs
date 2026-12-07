@@ -16,7 +16,7 @@ const csp = [
 const nextConfig = {
   // Production builds write to their own folder so a build never overwrites the output of a
   // running `next dev`. Dev keeps the default `.next`.
-  distDir: isDev ? ".next" : ".next-build",
+  distDir: isDev || process.env.VERCEL ? ".next" : ".next-build",
   reactStrictMode: true,
   poweredByHeader: false,
   async headers() {

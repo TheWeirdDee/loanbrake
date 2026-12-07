@@ -1,0 +1,8 @@
+{
+  "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+  "name": "Loanbrake",
+  "description": "Loanbrake repays part of your Aave loan on Celo before it is liquidated, from a separate wallet with a daily limit you set and can cancel.",
+  "services": [{ "name": "web", "endpoint": "https://loanbrake.vercel.app" }],
+  "registrations": [{ "agentId": 10333, "agentRegistry": "eip155:42220:0x8004A169FB4a3325136EB29fA0ceB6D2e539a432" }],
+  "supportedTrust": []
+}

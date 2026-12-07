@@ -1,0 +1,2 @@
+{ "name": "@loanbrake/scripts", "private": true, "type": "module",
+  "dependencies": { "@altananetwork/sdk": "1.2.0", "@celo/attribution-tags": "0.7.0", "viem": "2.58.10" } }
