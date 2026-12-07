@@ -56,6 +56,8 @@ The team rescue wallet's admin is a private key held by the builder. The passkey
 
 ## Results so far
 
+Fork tests: 5 of 5 pass against Celo mainnet state (`forge test --fork-url https://forno.celo.org`).
+
 Team: 1 protection, 1 rescue, 1 revoke, 1 refused rescue after revoke, 1 refused forbidden call. Independent borrowers: 0.
 
 ## Attribution
@@ -69,7 +71,7 @@ Code `celo_88d4579099a8`. Checked with `verifyTx` from `@celo/attribution-tags` 
 ## Run
 
 ```
-cd contracts && forge test --fork-url https://forno.celo.org
+cd contracts && ./install-deps.sh && forge test --fork-url https://forno.celo.org
 cd scripts && pnpm install
 node create-rescue-wallet.mjs
 node live.mjs rule <lineWad> <targetWad> <maxPerRepay>
@@ -84,6 +86,14 @@ Keys live in a gitignored `.env`. Web: `pnpm install && pnpm dev`.
 ## Honest limits
 
 New and unaudited. The Aave borrower base on Celo is small (about 105 wallets owe over USD 10). It only helps if the rescue wallet holds spare stablecoin. The continuous watcher, Telegram alerts and the web passkey flow are not live yet: the rescue above was sent by script.
+
+## Self Agent ID
+
+Not done. It needs a passport or ID from a supported country, and there wasn't time to finish the linked registration before the deadline. It's recommended for the event, not required for this track.
+
+## Docs
+
+[Architecture](docs/architecture.md) · [Security](docs/security.md) · [Runbook](docs/runbook.md) · [Mainnet log with every hash](docs/mainnet-log.md) · [Security policy](SECURITY.md)
 
 ## Licence
 
