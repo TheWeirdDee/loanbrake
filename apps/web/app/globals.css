@@ -80,7 +80,7 @@ th, td { text-align: left; padding: 0.4rem 0.5rem; border-bottom: 1px solid var(
 
 /* Editorial landing system. Product screens share the same warm palette. */
 :root { --bg:#F8F7EE; --fg:#1C211B; --muted:#62675D; --line:#DCDDD1; --accent:#194B38; }
-html { scroll-behavior:smooth; }
+html { scroll-behavior:auto; }
 .landing .hero { border-bottom:1px solid var(--line); }
 .landing .hero-inner { max-width:76rem; margin:auto; padding:6rem 1.5rem 2rem; display:flex; flex-direction:column; align-items:center; gap:3.5rem; }
 .landing .hero-inner > div:first-child { text-align:center; width:100%; }
@@ -140,10 +140,8 @@ html { scroll-behavior:smooth; }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 
 /* Soft light, frosted surfaces and a compact product demonstration. */
-html:has(#smooth-wrapper) { scroll-behavior:auto; }
-#smooth-content { overflow:clip; }
-.landing .hero { position:relative; isolation:isolate; border:0; background:#f4f3fa; overflow:hidden; }
-.hero-wash { position:absolute; z-index:-1; inset:-15%; background:radial-gradient(ellipse at 10% 25%,#bdc9fc 0%,transparent 52%),radial-gradient(ellipse at 92% 30%,#f3cbde 0%,transparent 55%),radial-gradient(ellipse at 50% 95%,#e0e6f4 0%,transparent 55%); background-size:150% 150%; background-position:0% 20%; opacity:.8; }
+.landing .hero { position:relative; isolation:isolate; border:0; background:#f5f7f1; overflow:hidden; }
+.hero-wash { position:absolute; z-index:-1; inset:0; background:radial-gradient(ellipse at 8% 22%,#194b381c 0%,transparent 58%),radial-gradient(ellipse at 94% 65%,#194b3812 0%,transparent 60%),linear-gradient(160deg,#f5f7f1,#e8eee7); }
 .landing .hero::after { content:''; pointer-events:none; position:absolute; inset:0; z-index:-1; opacity:.045; background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23000' filter='url(%23n)' opacity='.8' d='M0 0h180v180H0z'/%3E%3C/svg%3E"); }
 .landing .hero-inner { padding-bottom:4.5rem; gap:3rem; }
 .landing .pill { background:rgba(255,255,255,.64); border:0; box-shadow:0 8px 35px #4b507412,inset 0 1px 0 #ffffffdc; backdrop-filter:blur(24px); }
